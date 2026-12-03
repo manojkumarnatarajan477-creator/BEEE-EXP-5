@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name: MANOJ KUMAR N** | | **Reg. No.: 212225230168** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | | **Batch / Section: 26OD2200** | |
 
 ---
 
@@ -60,15 +60,16 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 ## CIRCUIT DIAGRAM
 
 ### A. Line regulation
+<img width="1121" height="446" alt="image" src="https://github.com/user-attachments/assets/5fdbcc68-1521-4da5-a7fb-0be26f1019d0" />
 
-<img width="849" height="330" alt="image" src="https://github.com/user-attachments/assets/cd66fbdb-68e8-4971-86dd-5282405e288b" />
 
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-<img width="770" height="324" alt="image" src="https://github.com/user-attachments/assets/29901486-b970-4e7d-b31e-5679543fb322" />
+<img width="1160" height="617" alt="image" src="https://github.com/user-attachments/assets/17456790-54e6-4ffa-b6f1-2bbf81cd8e50" />
+
 
 
 **Figure 2:** Zener voltage regulator – load regulation
